@@ -6,6 +6,16 @@ Whether you are building a gesture-controlled drone, a robotic arm, or simply lo
 
 ---
 
+## 📥 Download App (APK)
+
+You can download and install the app directly on any Android phone without needing to compile the code!
+
+1. Go to the **[Releases](../../releases/latest)** page of this repository.
+2. Download the `SensorBridge.apk` file.
+3. Open the file on your Android phone to install it. *(Note: You may need to allow "Install from Unknown Sources" in your Android settings).*
+
+---
+
 ## ✨ Key Features
 - **Universal Sensor Support**: Streams data from Accelerometers, Gyroscopes, Magnetometers, Temperature sensors, Light sensors, and more!
 - **High-Speed BLE Engine**: Uses a compact, pipe-delimited data protocol (`A:1.0,2.0,3.0|G:0.1,0.2,0.3`) for lightning-fast transmission via BLE `Write Without Response`.
