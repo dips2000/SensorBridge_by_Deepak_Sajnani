@@ -43,7 +43,7 @@ You can find it at [`ESP32_Arduino_Sample.txt`](./ESP32_Arduino_Sample.txt), or 
 
 ## 📱 Screenshots & UI
 
-*(Add screenshots of your application here! Great places to screenshot: The Home Dashboard with the live graphs, the Sensor Selection screen, and the Settings tab).*
+*i will add these Later , hehe . Try using this and Tell me what improvements i needed to add .*
 
 ---
 
