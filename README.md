@@ -44,10 +44,14 @@ To receive data, your MCU must advertise the following exact UUIDs:
 
 ---
 
-## 💻 Sample Code (ESP32/Arduino)
+## 💻 Sample Code & Demo Projects
 
-A fully functional Arduino IDE sketch for the ESP32 is included in the project! 
-You can find it at [`ESP32_Arduino_Sample.txt`](./ESP32_Arduino_Sample.txt), or you can download it directly from the **Settings** tab within the app.
+### 1. Basic BLE Receiver
+A fully functional Arduino IDE sketch for receiving raw sensor strings on the ESP32 is included at [`ESP32_Arduino_Sample.txt`](./ESP32_Arduino_Sample.txt), or you can download it directly from the **Settings** tab within the app.
+
+### 2. 🏎️ ESP32 Real-time Web Game Demo!
+Experience the full power of SensorBridge! We built a full top-down HTML5 car game hosted directly on the ESP32. When you tilt your phone, the ESP32 streams your motion data via WebSockets to a web browser on your laptop in real-time at 60 FPS!
+Check out the code in [`examples/ESP32_Car_Game`](./examples/ESP32_Car_Game/ESP32_Car_Game.ino).
 
 ---
 
